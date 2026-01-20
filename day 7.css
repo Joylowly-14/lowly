@@ -1,0 +1,48 @@
+img{
+    width:200px;
+    height:200px;
+    float:left;
+}
+a{
+    text-align:centre;
+    border:2px solid yellow;
+    margin:10px;
+    padding:20px;
+}
+.main{
+    background-color:violet;
+}
+h1{
+    color:white;
+}
+img{
+    margin:20px;
+}
+img{
+    margin-bottom:20px;
+}
+doctors {
+  display: flex;
+  flex-direction: column; /* images one below another */
+  gap: 30px; /* space between images */
+  padding: 20px;
+}
+
+.doctor-card {
+  text-align: center;
+}
+
+.doctor-card img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.doctor-card h3 {
+  margin: 10px 0 5px;
+}
+
+.doctor-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
